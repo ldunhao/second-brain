@@ -1,0 +1,107 @@
+[
+  {
+    "id": "tech-01",
+    "query": "ECONNREFUSED lexical search vs dense embeddings",
+    "expectedPaths": ["tech/rag-hybrid-search.md"]
+  },
+  {
+    "id": "tech-02",
+    "query": "Reciprocal Rank Fusion constant k=60 formula",
+    "expectedPaths": ["tech/rag-hybrid-search.md"]
+  },
+  {
+    "id": "tech-03",
+    "query": "migrating from S3 and SQS to Cloudflare R2 and Queues with Ports and Adapters",
+    "expectedPaths": ["tech/hexagonal-architecture.md"]
+  },
+  {
+    "id": "tech-04",
+    "query": "pgvector halfvec 4000 dimensions HNSW limit",
+    "expectedPaths": ["tech/pgvector-indexing.md"]
+  },
+  {
+    "id": "tech-05",
+    "query": "PostgreSQL cosine distance operator and GIN tsvector",
+    "expectedPaths": ["tech/pgvector-indexing.md"]
+  },
+  {
+    "id": "proj-01",
+    "query": "two process topology avoiding duplicate stdio MCP watchers",
+    "expectedPaths": ["projects/second-brain-design.md"]
+  },
+  {
+    "id": "proj-02",
+    "query": "chokidar inotify echo loop suppression with SHA-256 sync_state",
+    "expectedPaths": ["projects/second-brain-design.md"]
+  },
+  {
+    "id": "proj-03",
+    "query": "restic nightly snapshots 3-2-1 backup rule pg_dumpall",
+    "expectedPaths": ["projects/home-server-backup.md"]
+  },
+  {
+    "id": "travel-01",
+    "query": "Menbaka Fire Ramen and Nishiki Market Kyoto restaurants",
+    "expectedPaths": ["personal/travel/japan-tokyo-kyoto.md"]
+  },
+  {
+    "id": "travel-02",
+    "query": "Suica ICOCA digital transit card Haneda Tokyo neighborhoods",
+    "expectedPaths": ["personal/travel/japan-tokyo-kyoto.md"]
+  },
+  {
+    "id": "travel-03",
+    "query": "daily food budget JPY Kyoto temples Fushimi Inari",
+    "domain": "personal/travel",
+    "expectedPaths": ["personal/travel/japan-tokyo-kyoto.md"]
+  },
+  {
+    "id": "travel-04",
+    "query": "Laguna de los Tres Fitz Roy hiking trail El Chalten",
+    "expectedPaths": ["personal/travel/patagonia-trekking.md"]
+  },
+  {
+    "id": "travel-05",
+    "query": "W Circuit Torres del Paine refugio booking and hardshell wind",
+    "domain": "personal/travel",
+    "expectedPaths": ["personal/travel/patagonia-trekking.md"]
+  },
+  {
+    "id": "wish-01",
+    "query": "Dell UltraSharp U2725QE 4K 120Hz monitor Thunderbolt hub",
+    "expectedPaths": ["personal/wishlist/desk-setup-2026.md"]
+  },
+  {
+    "id": "wish-02",
+    "query": "Keychron Q11 split mechanical keyboard QMK VIA",
+    "domain": "personal/wishlist",
+    "expectedPaths": ["personal/wishlist/desk-setup-2026.md"]
+  },
+  {
+    "id": "wish-03",
+    "query": "BenQ ScreenBar Halo desk lamp monitor glare",
+    "expectedPaths": ["personal/wishlist/desk-setup-2026.md"]
+  },
+  {
+    "id": "wish-04",
+    "query": "Fujifilm X100VI street photography Classic Neg",
+    "status": "draft",
+    "expectedPaths": ["personal/wishlist/camera-gear.md"]
+  },
+  {
+    "id": "wish-05",
+    "query": "Sony A6700 autofocus tracking Peak Design Slide Lite tripod",
+    "status": "draft",
+    "expectedPaths": ["personal/wishlist/camera-gear.md"]
+  },
+  {
+    "id": "inbox-01",
+    "query": "Anthropic Contextual Retrieval paper prepending chunk context",
+    "expectedPaths": ["inbox/weekend-reading-list.md"]
+  },
+  {
+    "id": "inbox-02",
+    "query": "Designing Data-Intensive Applications log-structured storage CRDT",
+    "expectedPaths": ["inbox/weekend-reading-list.md"]
+  }
+]

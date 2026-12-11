@@ -1,0 +1,30 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg17
+    container_name: secondbrain-postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-secondbrain}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-secondbrain}
+      POSTGRES_DB: ${POSTGRES_DB:-secondbrain}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - secondbrain_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-secondbrain} -d ${POSTGRES_DB:-secondbrain}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  aws-emulator:
+    build:
+      context: ./docker
+      dockerfile: aws-emulator.Dockerfile
+    container_name: secondbrain-aws-emulator
+    ports:
+      - "127.0.0.1:${AWS_EMULATOR_PORT:-9297}:9297"
+    volumes:
+      - ./.aws-emulator:/home/emulator/.aws/emulator
+
+volumes:
+  secondbrain_pgdata:
